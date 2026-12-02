@@ -49,7 +49,6 @@
     if (platform === "twitch") {
       $("playerTitle").textContent = "Twitch Stream";
       $("platformTag").textContent = "TWITCH";
-      $("playerHint").textContent = "Twitch player · Sign in to chat and follow";
       $("openChannel").href =
         "https://www.twitch.tv/" + cfg.twitchChannel;
 
@@ -93,7 +92,7 @@
     } else {
       showPlaceholder(
         "YOUTUBE CURRENTLY OFFLINE",
-        "No public live broadcast was found. Check the channel for updates."
+        "No live broadcast yet, Please stay tunned."
       );
     }
   }
