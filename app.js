@@ -49,6 +49,7 @@
     if (platform === "twitch") {
       $("playerTitle").textContent = "Twitch Stream";
       $("platformTag").textContent = "TWITCH";
+       $("playerHint").textContent = "Twitch player · Sign in to chat and follow";
       $("openChannel").href =
         "https://www.twitch.tv/" + cfg.twitchChannel;
 
