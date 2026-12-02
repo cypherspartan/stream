@@ -1,4 +1,4 @@
-# CypherSpartan Live
+# CypherSpartan
 
 Static GitHub Pages streaming hub for Twitch and YouTube.
 
