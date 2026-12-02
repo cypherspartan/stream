@@ -1,0 +1,12 @@
+{
+  "updatedAt": null,
+  "twitch": {
+    "live": false,
+    "title": ""
+  },
+  "youtube": {
+    "live": false,
+    "title": "",
+    "videoId": ""
+  }
+}
