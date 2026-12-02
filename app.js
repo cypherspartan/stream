@@ -1,4 +1,3 @@
-
 (() => {
   const cfg = window.STREAM_CONFIG;
   const $ = id => document.getElementById(id);
@@ -49,10 +48,10 @@
     if (platform === "twitch") {
       $("playerTitle").textContent = "Twitch Stream";
       $("platformTag").textContent = "TWITCH";
-       $("playerHint").textContent = "Twitch player · Sign in to chat and follow";
+      $("playerHint").textContent = "Twitch player · Sign in to chat and follow";
+      $("openChannel").textContent = "OPEN TWITCH CHANNEL ↗";
       $("openChannel").href =
         "https://www.twitch.tv/" + cfg.twitchChannel;
-
       const iframe = document.createElement("iframe");
       const url = new URL("https://player.twitch.tv/");
 
@@ -74,6 +73,7 @@
     $("platformTag").textContent = "YOUTUBE";
     $("playerHint").textContent = "YouTube · Current live broadcast";
     $("openChannel").href = youtubeLiveUrl;
+    $("openChannel").textContent = "OPEN YOUTUBE LIVE ↗";
 
     if (youtubeData?.live && youtubeData.videoId) {
       const iframe = document.createElement("iframe");
