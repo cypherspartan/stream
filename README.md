@@ -2,18 +2,6 @@
 
 Static GitHub Pages streaming hub for Twitch and YouTube.
 
-## Repository setup
-
-1. Create a **public** GitHub repository named `stream` under `cypherspartan`.
-2. Upload all files in this folder to the repository root.
-3. In **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-4. In **Settings → Pages → Custom domain**, enter `stream.cypherspartan.net`.
-5. In Porkbun DNS, add:
-   - Type: `CNAME`
-   - Host: `stream`
-   - Answer: `cypherspartan.github.io`
-   - TTL: `600`
-6. After GitHub reports DNS check successful, enable **Enforce HTTPS**.
 
 ## Channels
 
