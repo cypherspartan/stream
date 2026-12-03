@@ -1,119 +1,133 @@
 
-    <section class="extras-section">
-      <div class="extras-heading">
-        <span class="section-kicker">EXPLORE MORE</span>
-        <h2>Check Out My Other Sites</h2>
-        <p>More projects and tools from CypherSpartan.</p>
-      </div>
-      <div class="link-grid">
-        <a class="link-card" href="https://sprites.cypherspartan.net" target="_blank" rel="noopener">
-          <span class="link-card-icon">✦</span>
-          <span class="link-card-copy">
-            <strong>Fortnite Sprite Collection</strong>
-            <small>Browse my Fortnite sprite collection.</small>
-          </span>
-          <span class="card-arrow">↗</span>
-        </a>
-        <a class="link-card" href="https://commands.cypherspartan.net" target="_blank" rel="noopener">
-          <span class="link-card-icon">⌘</span>
-          <span class="link-card-copy">
-            <strong>Streamer.bot Commands</strong>
-            <small>Explore my documented streaming commands.</small>
-          </span>
-          <span class="card-arrow">↗</span>
-        </a>
-      </div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Watch CypherSpartan on Twitch and YouTube.">
+  <title>CypherSpartan Stream Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="CypherSpartan Stream Hub home">
+      <span class="brand-mark">CS</span>
+      <span>
+        <strong>CYPHER<span>SPARTAN</span></strong>
+        <small>STREAM HUB</small>
+      </span>
+    </a>
+
+    <div class="header-right">
+      <a class="social-link" href="https://www.twitch.tv/cypherspartan"
+         target="_blank" rel="noopener">TWITCH ↗</a>
+      <a class="social-link" href="https://www.youtube.com/@CypherSpartan"
+         target="_blank" rel="noopener">YOUTUBE ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="eyebrow"><span></span> THE STREAM STARTS HERE</div>
+      <h1>WELCOME TO<br><em>THE LIVE FEED.</em></h1>
+      <p>One place to catch the action. Choose a platform and jump into the stream.</p>
     </section>
 
-    <section class="extras-section">
-      <div class="extras-heading">
-        <span class="section-kicker">WISHLIST</span>
-        <h2>Wishlist</h2>
+    <section class="stream-layout">
+      <div class="player-panel">
+        <div class="panel-heading">
+          <div>
+            <span class="section-kicker">NOW PLAYING</span>
+            <h2 id="playerTitle">Twitch Stream</h2>
+          </div>
+          <span class="platform-tag" id="platformTag">TWITCH</span>
+        </div>
+
+        <div class="player-frame" id="playerFrame">
+          <div class="player-placeholder" id="playerPlaceholder">
+            <div class="pulse-ring"><span>▶</span></div>
+            <strong>SELECT A PLATFORM</strong>
+            <small>Your selected stream will appear here.</small>
+          </div>
+        </div>
+
+        <div class="player-footer">
+          <span id="playerHint">Twitch player · Sign in to chat and follow</span>
+          <a id="openChannel"
+             href="https://www.twitch.tv/cypherspartan"
+             target="_blank" rel="noopener">OPEN CHANNEL ↗</a>
+        </div>
       </div>
-      <div class="link-grid">
-        <a class="link-card" href="https://throne.com/cypherspartan" target="_blank" rel="noopener">
-          <span class="link-card-icon">♡</span>
-          <span class="link-card-copy">
-            <strong>Throne Wishlist</strong>
-            <small>View my wishlist.</small>
+
+      <aside class="platform-panel">
+        <div class="panel-heading compact">
+          <div>
+            <span class="section-kicker">CHOOSE YOUR PLATFORM</span>
+            <h2>Watch here</h2>
+          </div>
+        </div>
+
+        <button class="platform-card active" data-platform="twitch">
+          <span class="platform-icon twitch-icon">t</span>
+          <span class="platform-copy">
+            <strong>Twitch</strong>
+            <small>twitch.tv/cypherspartan</small>
           </span>
           <span class="card-arrow">↗</span>
-        </a>
-      </div>
+        </button>
+
+        <button class="platform-card" data-platform="youtube">
+          <span class="platform-icon youtube-icon">▶</span>
+          <span class="platform-copy">
+            <strong>YouTube</strong>
+            <small>@CypherSpartan</small>
+          </span>
+          <span class="card-arrow">↗</span>
+        </button>
+
+        <div class="schedule-note">
+          <span class="note-icon">✦</span>
+          <div>
+            <strong>Thanks for being here.</strong>
+            <p>Follow on your favorite platform so you don't miss the next stream.</p>
+          </div>
+        </div>
+      </aside>
     </section>
 
-    <section class="extras-section">
-      <div class="extras-heading">
-        <span class="section-kicker">SUPPORT THE STREAM</span>
-        <h2>Support the Stream</h2>
-        <p>Thanks for supporting the channel. It is always appreciated.</p>
+    <section class="community">
+      <div>
+        <span class="section-kicker">STAY CONNECTED</span>
+        <h2>Catch you in chat.</h2>
+        <p>Follow, subscribe, and join the community on your preferred platform.</p>
       </div>
-      <div class="link-grid">
-        <a class="link-card" href="https://venmo.com/code?created=1748731262&amp;user_id=3286941910958081009" target="_blank" rel="noopener">
-          <span class="link-card-icon">$</span>
-          <span class="link-card-copy">
-            <strong>Venmo</strong>
-            <small>Send a tip through Venmo.</small>
-          </span>
-          <span class="card-arrow">↗</span>
-        </a>
-        <a class="link-card" href="https://www.tipeeestream.com/cypherspartan/donation" target="_blank" rel="noopener">
-          <span class="link-card-icon">♥</span>
-          <span class="link-card-copy">
-            <strong>TipeeeStream</strong>
-            <small>Support the stream.</small>
-          </span>
-          <span class="card-arrow">↗</span>
-        </a>
-      </div>
-    </section>
 
-    <section class="extras-section affiliates-section">
-      <div class="extras-heading">
-        <span class="section-kicker">PARTNERS &amp; AFFILIATES</span>
-        <h2>Partners &amp; Affiliates</h2>
-        <p>Check out my partners and their products.</p>
-      </div>
-      <div class="link-grid">
-        <a class="link-card" href="https://www.eronutrition.com/products/ero-elevate-blue-raspberry?sca_ref=8366864.6hBA9zMgS2st2la&amp;sca_source=LinkTree" target="_blank" rel="noopener">
-          <span class="link-card-icon">E</span>
-          <span class="link-card-copy">
-            <strong>ERO Nutrition</strong>
-            <small>Shop ERO Elevate.</small>
-          </span>
-          <span class="card-arrow">↗</span>
+      <div class="community-actions">
+        <a class="button button-twitch"
+           href="https://www.twitch.tv/cypherspartan"
+           target="_blank" rel="noopener">
+          FOLLOW ON TWITCH <span>↗</span>
         </a>
-        <a class="link-card" href="https://blacklyte.com/?sca_ref=9572523.JbBweLbTee&amp;sca_source=linktree" target="_blank" rel="noopener">
-          <span class="link-card-icon">B</span>
-          <span class="link-card-copy">
-            <strong>Blacklyte</strong>
-            <small>Gaming chairs and desks.</small>
-          </span>
-          <span class="card-arrow">↗</span>
-        </a>
-        <a class="link-card" href="https://starforgesystems.com/?sca_ref=10976270.Gd65oXJrMA&amp;utm_source=affiliate&amp;utm_medium=socialmedia&amp;utm_campaign=10976270" target="_blank" rel="noopener">
-          <span class="link-card-icon">S</span>
-          <span class="link-card-copy">
-            <strong>Starforge Systems</strong>
-            <small>Custom gaming PCs.</small>
-          </span>
-          <span class="card-arrow">↗</span>
-        </a>
-        <a class="link-card" href="https://visualsbyimpulse.com/?coupon-code=PMTYT2AEYB" target="_blank" rel="noopener">
-          <span class="link-card-icon">VBI</span>
-          <span class="link-card-copy">
-            <strong>Elgato Marketplace / VBI</strong>
-            <small>Stream graphics and assets.</small>
-          </span>
-          <span class="card-arrow">↗</span>
-        </a>
-        <a class="link-card" href="https://cinchgaming.com/" target="_blank" rel="noopener">
-          <span class="link-card-icon">C</span>
-          <span class="link-card-copy">
-            <strong>Cinch Gaming</strong>
-            <small>Custom controllers · Code LEGION117 saves 5%.</small>
-          </span>
-          <span class="card-arrow">↗</span>
+
+        <a class="button button-youtube"
+           href="https://www.youtube.com/@CypherSpartan"
+           target="_blank" rel="noopener">
+          SUBSCRIBE ON YOUTUBE <span>↗</span>
         </a>
       </div>
     </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> CYPHERSPARTAN</span>
+    <span>BUILT FOR THE COMMUNITY <b>◆</b></span>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
