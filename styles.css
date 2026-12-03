@@ -129,3 +129,32 @@ footer{border-top:1px solid #ffffff12;padding:22px 5vw;display:flex;justify-cont
     font-size: 20px;
   }
 }
+/* Community section */
+.community {
+  text-align: center;
+  padding: 64px 24px;
+  margin-top: 32px;
+  border-top: 1px solid rgba(0, 220, 255, 0.15);
+}
+
+.community .section-label {
+  color: #00d9ff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  margin-bottom: 16px;
+}
+
+.community h2 {
+  color: #ffffff;
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin: 0 0 14px;
+}
+
+.community p {
+  color: #aab8c8;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto;
+}
