@@ -217,7 +217,7 @@ h1 em {
 
 .stream-layout + .extras-section {
   display: block;
-  margin-top: 22px;
+  gap: 22px;
 }
 
 .player-panel,
@@ -531,6 +531,7 @@ footer b {
 
   .stream-layout {
     grid-template-columns: 1fr
+    gap: 22px;
   }
 
   .intro {
