@@ -590,13 +590,13 @@ footer b {
   }
 
   h1 em {
-    display: inline-block;
-    font-size: 0.88em;
-    letter-spacing: 0.04em;
-    word-spacing: 0.08em;
+     display: inline-block;
+    font-size: 0.82em;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    word-spacing: 0.10em;
     white-space: nowrap;
-    transform: scaleX(1.06);
-    transform-origin: left center;
+    transform: none;
   }
   .panel-heading {
     padding: 16px
