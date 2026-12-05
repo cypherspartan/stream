@@ -585,12 +585,13 @@ footer b {
   }
 
   h1 em {
-    display: inline;
+    display: inline-block;
     font-size: 0.88em;
-    letter-spacing: -0.02em;
-    white-space: normal;
+    letter-spacing: 0;
+    white-space: nowrap;
+    transform: scaleX(1.04);
+    transform-origin: left center;
   }
-
   .panel-heading {
     padding: 16px
   }
