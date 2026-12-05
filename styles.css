@@ -216,7 +216,7 @@ h1 em {
 }
 .stream-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.8fr) minmax(280px, .85fr);
+  grid-template-columns: 1fr;
   gap: 22px;
 }
 .stream-layout + .extras-section {
