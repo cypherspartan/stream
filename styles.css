@@ -204,7 +204,8 @@ h1 em {
   font-style: normal;
   color: transparent;
   -webkit-text-stroke: 1px #91a5c3;
-  text-shadow: 0 0 35px #5d76a022
+  text-shadow: 0 0 35px #5d76a022;
+  letter-spacing: 0.02em;
 }
 
 .intro p,
@@ -528,7 +529,11 @@ footer b {
   .header-right {
     gap: 12px
   }
-
+  
+    h1 em {
+    letter-spacing: 0.03em;
+  }
+  
   .social-link {
     display: none
   }
@@ -587,11 +592,11 @@ footer b {
   h1 em {
     display: inline-block;
     font-size: 0.88em;
-    letter-spacing: 0;
+    letter-spacing: 0.04em;
     word-spacing: 0.08em;
     white-space: nowrap;
     transform: scaleX(1.06);
-    transform-origin: left center
+    transform-origin: left center;
   }
   .panel-heading {
     padding: 16px
