@@ -214,10 +214,14 @@ h1 em {
   line-height: 1.7;
   margin: 0
 }
-
+.stream-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(280px, .85fr);
+  gap: 22px;
+}
 .stream-layout + .extras-section {
   display: block;
-  gap: 22px;
+  margin-top: 22px;
 }
 
 .player-panel,
@@ -530,7 +534,7 @@ footer b {
   }
 
   .stream-layout {
-    grid-template-columns: 1fr
+    grid-template-columns: 1fr;
     gap: 22px;
   }
 
