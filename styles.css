@@ -580,8 +580,16 @@ footer b {
   }
 
   h1 {
-    letter-spacing: -2px
-  }
+    font-size: clamp(34px, 9vw, 42px);
+    letter-spacing: -2px;
+      }
+      
+  h1 em {
+     display: inline-block;
+     font-size: 0.72em;
+     letter-spacing: -0.04em;
+     white-space: nowrap;
+    }
 
   .panel-heading {
     padding: 16px
